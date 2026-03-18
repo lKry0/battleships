@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle Ships</title>
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <h1 class="main__title">
+            BattleShip Game
+        </h1>
+        <div class="container">
+
+            <div class="grid">
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="9" id="cell-2"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="A" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="2" id="cell-5"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="3" id="cell-5"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="4" id="cell-5"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="5" id="cell-5"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="6" id="cell-5"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="9" id="cell-2"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="B" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="9" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="C" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="9" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="D" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="7" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="9" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="E" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="7" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="9" id="cell-4"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="F" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="7" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="9" id="cell-4"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="G" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="2" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="3" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="4" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="5" id="cell-3"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="9" id="cell-4"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="H" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="9" id="cell-4"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="I" data-column="10" id="cell-0"></div>
+
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="1" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="2" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="3" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="4" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="5" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="6" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="7" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="8" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="9" id="cell-0"></div>
+                <div class="grid-cell" onclick="clickProsition(this)" data-row="J" data-column="10-" id="cell-0"></div>
+
+                <div class="grid-rows">
+                    <div class="grid-row">A</div>
+                    <div class="grid-row">B</div>
+                    <div class="grid-row">C</div>
+                    <div class="grid-row">D</div>
+                    <div class="grid-row">E</div>
+                    <div class="grid-row">F</div>
+                    <div class="grid-row">G</div>
+                    <div class="grid-row">H</div>
+                    <div class="grid-row">I</div>
+                    <div class="grid-row">J</div>
+                </div>
+
+                <div class="grid-columns">
+                    <div class="grid-column">1</div>
+                    <div class="grid-column">2</div>
+                    <div class="grid-column">3</div>
+                    <div class="grid-column">4</div>
+                    <div class="grid-column">5</div>
+                    <div class="grid-column">6</div>
+                    <div class="grid-column">7</div>
+                    <div class="grid-column">8</div>
+                    <div class="grid-column">9</div>
+                    <div class="grid-column">10</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="stats">
+            <h3 class="stats__title">
+                Stats
+            </h3>
+            <p class="stats__text">
+
+            </p>
+        </div>
+    </main>
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
